@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Turchanova_03_07\\Turchanova_03_07\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DAB678D5-F5BA-4347-954F-5990B8D72591}|child\\child.vcxproj|C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Turchanova_03_07\\Turchanova_03_07\\child\\child.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DAB678D5-F5BA-4347-954F-5990B8D72591}|child\\child.vcxproj|solutionrelative:child\\child.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B8FC44-03A4-4006-9A2E-64F766E4508C}|Turchanova_03_07\\Turchanova_03_07.vcxproj|C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Turchanova_03_07\\Turchanova_03_07\\Turchanova_03_07\\Turchanova_03_07.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1B8FC44-03A4-4006-9A2E-64F766E4508C}|Turchanova_03_07\\Turchanova_03_07.vcxproj|solutionrelative:Turchanova_03_07\\Turchanova_03_07.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "child.cpp",
+              "DocumentMoniker": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Turchanova_03_07\\Turchanova_03_07\\child\\child.cpp",
+              "RelativeDocumentMoniker": "child\\child.cpp",
+              "ToolTip": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Turchanova_03_07\\Turchanova_03_07\\child\\child.cpp*",
+              "RelativeToolTip": "child\\child.cpp*",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-14T05:53:09.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Turchanova_03_07.cpp",
+              "DocumentMoniker": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Turchanova_03_07\\Turchanova_03_07\\Turchanova_03_07\\Turchanova_03_07.cpp",
+              "RelativeDocumentMoniker": "Turchanova_03_07\\Turchanova_03_07.cpp",
+              "ToolTip": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Turchanova_03_07\\Turchanova_03_07\\Turchanova_03_07\\Turchanova_03_07.cpp*",
+              "RelativeToolTip": "Turchanova_03_07\\Turchanova_03_07.cpp*",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-14T05:48:44.009Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
